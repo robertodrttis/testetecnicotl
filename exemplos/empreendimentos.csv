@@ -1,0 +1,8 @@
+construtora,cidade,area-do-terreno,numero-de-torres,altura-da-torre,area-da-torre,area-de-lazer
+Construtora A,São Paulo,1000.0,2,25.0,300.0,150.0
+Construtora B,Rio de Janeiro,1200.0,1,28.0,400.0,
+Alpha,Boituva,2000.0,3,20.0,250.0,300.0
+Construtora C,Guaratinguetá,1500.0,4,18.0,200.0,200.0
+Construtora D,São Paulo,800.0,2,35.0,350.0,50.0
+Construtora E,Boituva,1800.0,6,22.0,180.0,250.0
+

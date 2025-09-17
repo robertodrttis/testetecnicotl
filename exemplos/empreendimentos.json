@@ -1,0 +1,56 @@
+[
+  {
+    "construtora": "Construtora A",
+    "cidade": "São Paulo",
+    "area-do-terreno": 1000.0,
+    "numero-de-torres": 2,
+    "altura-da-torre": 25.0,
+    "area-da-torre": 300.0,
+    "area-de-lazer": 150.0
+  },
+  {
+    "construtora": "Construtora B",
+    "cidade": "Rio de Janeiro",
+    "area-do-terreno": 1200.0,
+    "numero-de-torres": 1,
+    "altura-da-torre": 28.0,
+    "area-da-torre": 400.0
+  },
+  {
+    "construtora": "Alpha",
+    "cidade": "Boituva",
+    "area-do-terreno": 2000.0,
+    "numero-de-torres": 3,
+    "altura-da-torre": 20.0,
+    "area-da-torre": 250.0,
+    "area-de-lazer": 300.0
+  },
+  {
+    "construtora": "Construtora C",
+    "cidade": "Guaratinguetá",
+    "area-do-terreno": 1500.0,
+    "numero-de-torres": 4,
+    "altura-da-torre": 18.0,
+    "area-da-torre": 200.0,
+    "area-de-lazer": 200.0
+  },
+  {
+    "construtora": "Construtora D",
+    "cidade": "São Paulo",
+    "area-do-terreno": 800.0,
+    "numero-de-torres": 2,
+    "altura-da-torre": 35.0,
+    "area-da-torre": 350.0,
+    "area-de-lazer": 50.0
+  },
+  {
+    "construtora": "Construtora E",
+    "cidade": "Boituva",
+    "area-do-terreno": 1800.0,
+    "numero-de-torres": 6,
+    "altura-da-torre": 22.0,
+    "area-da-torre": 180.0,
+    "area-de-lazer": 250.0
+  }
+]
+
